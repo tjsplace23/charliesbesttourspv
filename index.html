@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charlie's Best Tours PV | Puerto Vallarta Tours & Adventures</title>
+<meta name="description" content="Book Puerto Vallarta's best adventures: waterfall & snorkel boat tours, zipline canopy, Can-Am jungle off-roading, pirate ship cruises, private yacht charters, dolphin watching, parasailing and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="concept-ribbon" id="conceptRibbon">
+  🚧 <strong>Concept draft</strong> for Charlie to review — sample prices, photos & payment links are placeholders. Nothing is live yet.
+  <button id="ribbonClose" aria-label="Dismiss">✕</button>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a href="#top" class="logo">
+      <span class="anchor-badge">⚓</span>
+      <span class="logo-text">
+        <span class="name">Charlie's Best Tours</span>
+        <span class="tag">Puerto Vallarta</span>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#tours">Tours</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="https://wa.me/5213221209719" class="btn btn-outline btn-outline-nav-hide" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="#tours" class="btn btn-primary">Book Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <video autoplay muted loop playsinline poster="media/img/catamaran-poster.jpg">
+      <source src="media/video/catamaran-open-water.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-content container">
+    <span class="eyebrow">Puerto Vallarta, Mexico</span>
+    <h1>Your Puerto Vallarta <span>Adventure</span> Starts Here</h1>
+    <p class="sub">Waterfalls, hidden islands, jungle off-roading, pirate ships and sunset sails — Charlie's Best Tours PV puts the whole bay on your itinerary. Locally owned, guest-first, and ready when you are.</p>
+    <div class="hero-cta">
+      <a href="#tours" class="btn btn-primary">Explore Tours &amp; Book</a>
+      <a href="https://wa.me/5213221209719" class="btn btn-outline" target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
+    </div>
+    <div class="trust-strip">
+      <div class="trust-item"><span class="ico">👨‍👩‍👧‍👦</span> Family Owned &amp; Local</div>
+      <div class="trust-item"><span class="ico">🗣️</span> Bilingual Guides</div>
+      <div class="trust-item"><span class="ico">⭐</span> 5-Star Guest Reviews</div>
+      <div class="trust-item"><span class="ico">🏨</span> Hotel Pickup Available</div>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll ⌄</div>
+</section>
+
+<div class="wave" style="background:var(--pv-sand);">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#0b3d4e" d="M0,32 C240,80 480,0 720,20 C960,40 1200,90 1440,30 L1440,0 L0,0 Z"></path></svg>
+</div>
+
+<!-- ================= TOURS ================= -->
+<section class="section section-sand" id="tours">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Choose Your Adventure</span>
+      <h2>Tours &amp; Activities</h2>
+      <p>Every tour below opens a live availability calendar — pick a date, pick a time, and lock it in. Sample pricing shown; final rates &amp; payment links to be confirmed with Charlie.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Tours</button>
+      <button class="filter-btn" data-filter="water">On the Water</button>
+      <button class="filter-btn" data-filter="land">Land &amp; Jungle</button>
+      <button class="filter-btn" data-filter="family">Family &amp; Beach</button>
+    </div>
+
+    <div class="tour-grid" id="tourGrid"><!-- rendered by js/main.js --></div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="section section-white" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">See It For Yourself</span>
+      <h2>Photos &amp; Videos From the Bay</h2>
+      <p>A peek at real trips — click any tile to play.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"><!-- rendered by js/main.js --></div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="section section-sand" id="why-us">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why Charlie's</span>
+      <h2>Puerto Vallarta Tours, Done Right</h2>
+      <p>A local crew that knows the bay, the jungle and the best days to go — so you just show up and enjoy.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="ico">⚓</div>
+        <h3>Locally Owned</h3>
+        <p>Run by Puerto Vallarta locals who know every cove, trail and captain in the bay.</p>
+      </div>
+      <div class="feature-card">
+        <div class="ico">🛡️</div>
+        <h3>Safety First</h3>
+        <p>Licensed operators, certified gear, and experienced bilingual guides on every tour.</p>
+      </div>
+      <div class="feature-card">
+        <div class="ico">👨‍👩‍👧‍👦</div>
+        <h3>Made for Groups</h3>
+        <p>Family reunions, couples' trips or solo travelers — small groups and private options available.</p>
+      </div>
+      <div class="feature-card">
+        <div class="ico">💳</div>
+        <h3>Easy Online Booking</h3>
+        <p>Pick your date, pay securely online, and get instant confirmation by WhatsApp or email.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section section-white" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Guest Reviews</span>
+      <h2>What Travelers Are Saying</h2>
+      <p>Sample reviews shown for layout — swap in Charlie's real guest reviews before launch.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <span class="sample-flag">Sample</span>
+        <div class="stars">★★★★★</div>
+        <p>"The waterfall and snorkel tour was the highlight of our whole trip to Vallarta. Our guide was hilarious and the beach lunch was amazing!"</p>
+        <div class="testi-who">
+          <div class="testi-avatar">J</div>
+          <div><div class="who-name">Jenna R.</div><div class="who-trip">Family trip · Los Arcos &amp; Las Ánimas</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <span class="sample-flag">Sample</span>
+        <div class="stars">★★★★★</div>
+        <p>"Did the Can-Am jungle tour with my brothers — pure adrenaline. Great crew, safe equipment, would book again in a heartbeat."</p>
+        <div class="testi-who">
+          <div class="testi-avatar">M</div>
+          <div><div class="who-name">Marcus T.</div><div class="who-trip">Guys trip · Jungle Off-Road</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <span class="sample-flag">Sample</span>
+        <div class="stars">★★★★★</div>
+        <p>"Sunset cruise was magical. Drinks kept coming, the views of the bay were unreal, and booking online was super easy."</p>
+        <div class="testi-who">
+          <div class="testi-avatar">A</div>
+          <div><div class="who-name">Ana &amp; Luis</div><div class="who-trip">Anniversary trip · Sunset Cruise</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section section-sand" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Good to Know</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q">Do you offer hotel pickup? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Yes — most tours include round-trip pickup from hotels in the Puerto Vallarta / Nuevo Vallarta / Marina zones. Let us know your hotel when booking.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What's your cancellation policy? <span class="plus">+</span></button>
+        <div class="faq-a"><p><em>Placeholder — confirm with Charlie:</em> free cancellation up to 24–48 hours before departure for a full refund.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What should I bring? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Swimsuit, sunscreen (reef-safe if possible), a towel, water shoes for jungle/waterfall tours, and a light jacket for evening cruises.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I pay, and is my booking confirmed instantly? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Select your date and time, then complete secure payment online. You'll get a confirmation via WhatsApp or email within the hour.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What happens if it rains? <span class="plus">+</span></button>
+        <div class="faq-a"><p><em>Placeholder — confirm with Charlie:</em> water tours run rain or shine unless conditions are unsafe, in which case we'll help you reschedule.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section section-navy" id="contact">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Ready to Book Your Puerto Vallarta Adventure?</h2>
+      <p>Message us on WhatsApp for same-day availability, group rates, or custom itineraries — or book directly above.</p>
+      <a href="https://wa.me/5213221209719" class="btn btn-primary" target="_blank" rel="noopener">💬 Message Us on WhatsApp</a>
+    </div>
+
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow">Get In Touch</span>
+        <h2>Charlie's Best Tours PV</h2>
+        <ul class="contact-list">
+          <li><span class="ico">📍</span><div><b>Meeting Point</b><span>Marina Vallarta / Los Muertos Pier — exact address TBD</span></div></li>
+          <li><span class="ico">📞</span><div><b>Phone / WhatsApp</b><span>+52 1 322 120 9719</span></div></li>
+          <li><span class="ico">✉️</span><div><b>Email</b><span>carlosruea9@hotmail.com</span></div></li>
+          <li><span class="ico">🕘</span><div><b>Hours</b><span>Daily 7:00 AM – 8:00 PM</span></div></li>
+        </ul>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+        </div>
+      </div>
+      <div class="map-embed">
+        <iframe src="https://www.google.com/maps?q=Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&output=embed" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:12px;">
+          <span class="anchor-badge">⚓</span>
+          <span class="logo-text"><span class="name">Charlie's Best Tours</span><span class="tag">Puerto Vallarta</span></span>
+        </div>
+        <p>Puerto Vallarta's local guide to waterfalls, the open bay, and everything in between.</p>
+      </div>
+      <div>
+        <h4>Tours</h4>
+        <ul>
+          <li><a href="#tours">Waterfall &amp; Snorkel</a></li>
+          <li><a href="#tours">Jungle Off-Road</a></li>
+          <li><a href="#tours">Islas Marietas</a></li>
+          <li><a href="#tours">Pirate Ship Cruise</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://wa.me/5213221209719" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Charlie's Best Tours PV. All rights reserved.</span>
+      <span>Concept design draft — content, prices &amp; links are placeholders pending final review.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5213221209719" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp us">💬</a>
+
+<!-- ================= BOOKING MODAL ================= -->
+<div class="modal-overlay" id="bookingModal">
+  <div class="modal">
+    <button class="modal-close" id="modalCloseBtn">✕</button>
+    <div class="modal-hero" id="modalHero">
+      <div class="modal-hero-text">
+        <h3 id="modalTourTitle">Tour Name</h3>
+        <span id="modalTourTag">Tagline · Duration</span>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div>
+        <div class="modal-section-title">⚓ Tour Highlights</div>
+        <ul class="tour-highlights" id="modalHighlights"></ul>
+
+        <div class="modal-section-title">📅 Select a Date</div>
+        <div class="calendar">
+          <div class="calendar-head">
+            <button id="calPrev">‹</button>
+            <span class="cal-month" id="calMonthLabel"></span>
+            <button id="calNext">›</button>
+          </div>
+          <div class="cal-grid" id="calGrid"></div>
+        </div>
+
+        <div class="modal-section-title" style="margin-top:18px;">🕐 Select a Time</div>
+        <div class="slot-row" id="slotRow"></div>
+      </div>
+
+      <div>
+        <div class="modal-section-title">👥 Guests</div>
+        <div class="guest-row">
+          <div class="guest-label">Adults<small>Age 13+</small></div>
+          <div class="stepper">
+            <button data-type="adult" data-step="-1">−</button>
+            <span id="guestAdultCount">2</span>
+            <button data-type="adult" data-step="1">+</button>
+          </div>
+        </div>
+        <div class="guest-row" id="childRow">
+          <div class="guest-label">Children<small>Age 4–12</small></div>
+          <div class="stepper">
+            <button data-type="child" data-step="-1">−</button>
+            <span id="guestChildCount">0</span>
+            <button data-type="child" data-step="1">+</button>
+          </div>
+        </div>
+
+        <div class="summary-box">
+          <div class="summary-row"><span>Date</span><span id="summaryDate">Select a date</span></div>
+          <div class="summary-row"><span>Time</span><span id="summarySlot">Select a time</span></div>
+          <div class="summary-row"><span>Guests</span><span id="summaryGuests">—</span></div>
+          <div class="summary-total"><span>Total (USD)</span><span class="amt" id="summaryTotal">$0</span></div>
+        </div>
+
+        <a href="#" id="payBtn" class="btn btn-primary btn-block mt-40" target="_blank" rel="noopener">Continue to Secure Payment →</a>
+        <p class="modal-note">Payment link is a <strong>placeholder</strong> for this concept (Stripe/PayPal to be connected). You'll receive a confirmation via WhatsApp or email once booking is finalized.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">✕</button>
+  <div id="lightboxBody"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
